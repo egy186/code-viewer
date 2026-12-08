@@ -4,11 +4,12 @@
   <meta charset="utf-8" />
   <title>Options</title>
   <style>
-    @media (prefers-color-scheme: dark) {
-      body {
-        background: #23222b;
-        color: #fbfbfe;
-      }
+    :root {
+      color-scheme: light dark;
+    }
+    body {
+      background-color: light-dark(#ffffff, #252428);
+      color: light-dark(#180e30, #f2f0f8);
     }
   </style>
   <script type="module" src="src/options.ts"></script>
