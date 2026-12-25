@@ -42,7 +42,7 @@
     "@types/firefox-webext-browser": "^143.0.1",
     "eslint": "^10.17.0",
     "eslint-import-resolver-typescript": "^4.4.6",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "highlight.js": "^11.13.0",
     "rimraf": "^6.1.4",
     "typescript": "^6.0.3",
